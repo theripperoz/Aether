@@ -175,6 +175,36 @@
   ],
   "products": [
     {
+      "id": 1796824238309,
+      "name": "Leather bag",
+      "price": 310,
+      "compareAtPrice": 0,
+      "stockQty": 10,
+      "pinned": false,
+      "category": "3D Rail",
+      "stockLabel": "LIMITED DROP",
+      "color": "#141414",
+      "swatches": [
+        {
+          "name": "Primary",
+          "hex": "#141414",
+          "img": "https://raw.githubusercontent.com/theripperoz/Aether/main/assets/products/1796824235478_1505_png.webp"
+        }
+      ],
+      "image": "https://raw.githubusercontent.com/theripperoz/Aether/main/assets/products/1796824235478_1505_png.webp",
+      "extraImages": [],
+      "hasSizes": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "showSizeGuide": true,
+      "desc": "Limited spatial collection piece.",
+      "reviews": []
+    },
+    {
       "id": 1796822236054,
       "name": "Leather bag obd67",
       "price": 690,
@@ -295,5 +325,5 @@
     }
   ],
   "orders": [],
-  "_lastSyncedAt": 1796824096866
+  "_lastSyncedAt": 1796824238311
 }
