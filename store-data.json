@@ -269,7 +269,7 @@
       "name": "Cibeles Crimson Slip",
       "price": 290,
       "compareAtPrice": 350,
-      "stockQty": 2,
+      "stockQty": 1,
       "pinned": true,
       "category": "3D Rail",
       "stockLabel": "LIMITED DROP",
@@ -324,6 +324,18 @@
       "reviews": []
     }
   ],
-  "orders": [],
-  "_lastSyncedAt": 1796824238311
+  "orders": [
+    {
+      "orderId": "ORD-916226",
+      "date": "12/9/2026, 7:51:53 PM",
+      "customerName": "Issaa",
+      "phone": "0851566685",
+      "address": "Ggdthj ytgbnjki",
+      "message": "Pay: bKash (TrxID: Ytggbn344) · Zone: Inside Dhaka · 🎁 Gift Wrap",
+      "items": "Cibeles Crimson Slip [Crimson] (S) x1",
+      "total": 295,
+      "status": "Pending"
+    }
+  ],
+  "_lastSyncedAt": 1796824313124
 }
